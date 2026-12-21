@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T20:53:20.323783+00:00",
+  "generated_at": "2026-12-21T00:02:19.154179+00:00",
   "source": "GeckoTerminal hour OHLCV",
   "coverage": {
-    "requested": 79,
-    "processed": 79,
-    "available": 27
+    "requested": 77,
+    "processed": 77,
+    "available": 25
   },
   "tokens": {
     "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 31.6268032013393,
-      "previous_close": 31.567238438917997,
+      "last_close": 31.014727327186296,
+      "previous_close": 31.502754608193595,
       "resistance_prior_19": 32.0737159861355,
       "support_prior_19": 29.255335982732497,
       "new_event": false,
@@ -23,16 +23,16 @@
     },
     "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
-      "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.421047105137155,
-      "previous_close": 0.419402281063887,
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 0.40670287618866097,
+      "previous_close": 0.408790426107895,
       "resistance_prior_19": 0.425526741601998,
-      "support_prior_19": 0.41094457599152195,
-      "new_event": false,
-      "last_event_key": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1797724800:PROVISIONAL_HOURLY_BREAKOUT",
+      "support_prior_19": 0.408790426107895,
+      "new_event": true,
+      "last_event_key": "base:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee:1797804000:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "unavailable",
         "source": "GDELT DOC 2.0",
@@ -40,17 +40,17 @@
         "articles": [],
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
-        "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+        "error": "HTTP Error 429: Too Many Requests"
       }
     },
     "base:0x3722264ab15a1dfce5a5af89e6547f7949a8aba3": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 5.5556398245649296e-05,
-      "previous_close": 5.4244492676006096e-05,
+      "last_close": 5.075690752832469e-05,
+      "previous_close": 5.099822478192069e-05,
       "resistance_prior_19": 5.6667960210223695e-05,
       "support_prior_19": 4.612898387225749e-05,
       "new_event": false,
@@ -64,18 +64,18 @@
         "note": "Sampled relevant news is not proof of organic trends or total web coverage."
       }
     },
-    "base:0xb20000000000000000000078ee7ce2fe4908108c": {
+    "base:0x940181a94a35a4569e4529a3cdfb74e38fd98631": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
-      "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 140.21640829248798,
-      "previous_close": 140.444208413533,
-      "resistance_prior_19": 141.137470738501,
-      "support_prior_19": 139.086198672863,
-      "new_event": false,
-      "last_event_key": "base:0xb20000000000000000000078ee7ce2fe4908108c:1797703200:PROVISIONAL_HOURLY_BREAKDOWN",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 0.405788075782773,
+      "previous_close": 0.408465020680385,
+      "resistance_prior_19": 0.424880078436227,
+      "support_prior_19": 0.408465020680385,
+      "new_event": true,
+      "last_event_key": "base:0x940181a94a35a4569e4529a3cdfb74e38fd98631:1797804000:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "unavailable",
         "source": "GDELT DOC 2.0",
@@ -88,49 +88,50 @@
     },
     "base:0xbf8e8f0e8866a7052f948c16508644347c57aba3": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 4.8322690112161294e-05,
-      "previous_close": 4.7039096036841695e-05,
+      "last_close": 4.704437885344329e-05,
+      "previous_close": 4.8811440223686996e-05,
       "resistance_prior_19": 5.15898409836006e-05,
       "support_prior_19": 4.03417870377877e-05,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
     },
-    "base:0x940181a94a35a4569e4529a3cdfb74e38fd98631": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": "base:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82:1797649200:PROVISIONAL_HOURLY_BREAKOUT",
+    "base:0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": {
+      "status": "sufficient",
+      "last_closed_at": 1797804000,
+      "reason": "closed_candles_available",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 1.6951373870085298,
+      "previous_close": 1.71585197268553,
+      "resistance_prior_19": 1.7615386202309,
+      "support_prior_19": 1.71585197268553,
+      "new_event": true,
+      "last_event_key": "base:0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842:1797804000:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
-        "status": "ambiguous_identity",
+        "status": "unavailable",
         "source": "GDELT DOC 2.0",
         "sample_count_24h": null,
         "articles": [],
         "trend_status": "not_established",
-        "note": "Sampled relevant news is not proof of organic trends or total web coverage."
-      },
-      "last_closed_at": 1797768000
+        "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
+        "error": "HTTP Error 429: Too Many Requests"
+      }
     },
     "base:0xb20000000000000000000016e38fd364d271ba28": {
-      "status": "unavailable",
+      "status": "sufficient",
+      "last_closed_at": 1797804000,
+      "reason": "closed_candles_available",
       "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
+      "signal": "NO_NEW_BOUNDARY_CROSSING",
+      "last_close": 150.464532203061,
+      "previous_close": 151.19563800011298,
+      "resistance_prior_19": 153.227003195047,
+      "support_prior_19": 149.73450139659099,
       "new_event": false,
       "last_event_key": "base:0xb20000000000000000000016e38fd364d271ba28:1797782400:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
@@ -141,17 +142,25 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      },
-      "last_closed_at": 1797782400
+      }
     },
-    "base:0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": {
+    "base:0xb20000000000000000000078ee7ce2fe4908108c": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
       "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
-      "last_event_key": null,
-      "last_news": null
+      "last_event_key": "base:0xb20000000000000000000078ee7ce2fe4908108c:1797703200:PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_news": {
+        "status": "unavailable",
+        "source": "GDELT DOC 2.0",
+        "sample_count_24h": null,
+        "articles": [],
+        "trend_status": "not_established",
+        "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
+        "error": "HTTP Error 429: Too Many Requests"
+      },
+      "last_closed_at": 1797793200
     },
     "base:0x4200000000000000000000000000000000000006": {
       "status": "unavailable",
@@ -164,15 +173,10 @@
       "last_closed_at": 1797688800
     },
     "base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 46882.4451697128,
-      "previous_close": 46843.39687343939,
-      "resistance_prior_19": 47094.7640096392,
-      "support_prior_19": 46167.3976184195,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": "base:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf:1797249600:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
@@ -183,15 +187,21 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0:1797588000:PROVISIONAL_HOURLY_BREAKDOWN",
+      "status": "sufficient",
+      "last_closed_at": 1797804000,
+      "reason": "closed_candles_available",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKOUT",
+      "last_close": 0.011978694049904499,
+      "previous_close": 0.0115877238481821,
+      "resistance_prior_19": 0.0115877238481821,
+      "support_prior_19": 0.0104027660069225,
+      "new_event": true,
+      "last_event_key": "base:0x07b3d902783c3c12b077508c3b5c00113d1291d0:1797804000:PROVISIONAL_HOURLY_BREAKOUT",
       "last_news": {
         "status": "ambiguous_identity",
         "source": "GDELT DOC 2.0",
@@ -199,8 +209,7 @@
         "articles": [],
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage."
-      },
-      "last_closed_at": 1797768000
+      }
     },
     "base:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
       "status": "unavailable",
@@ -230,18 +239,14 @@
       "last_news": null
     },
     "base:0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.9987094761229249,
-      "previous_close": 0.9970989025765059,
-      "resistance_prior_19": 1.00433106908013,
-      "support_prior_19": 0.9943968160031409,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
-      "last_news": null
+      "last_news": null,
+      "last_closed_at": 1797793200
     },
     "base:0xb200000000000000000000bdb78b7b145fb15d7f": {
       "status": "unavailable",
@@ -263,20 +268,6 @@
       "last_news": null
     },
     "base:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
-      "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 9.18581117177733e-05,
-      "previous_close": 9.16010844694294e-05,
-      "resistance_prior_19": 9.27696882476135e-05,
-      "support_prior_19": 8.727178786300709e-05,
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
@@ -284,7 +275,21 @@
       "new_event": false,
       "last_event_key": null,
       "last_news": null,
-      "last_closed_at": 1797746400
+      "last_closed_at": 1797793200
+    },
+    "base:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": {
+      "status": "sufficient",
+      "last_closed_at": 1797804000,
+      "reason": "closed_candles_available",
+      "news_trigger": false,
+      "signal": "NO_NEW_BOUNDARY_CROSSING",
+      "last_close": 0.025616657992001097,
+      "previous_close": 0.0252670890133129,
+      "resistance_prior_19": 0.026431176459620297,
+      "support_prior_19": 0.0225965690658964,
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null
     },
     "arbitrum:0x912ce59144191c1204e64559fe8253a0e49e6548": {
       "status": "unavailable",
@@ -323,12 +328,12 @@
     },
     "arbitrum:0x004b506865409877c9fa29bfb1eba929984b9bbc": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 1.0006508542314498,
-      "previous_close": 0.9993811426913191,
+      "last_close": 0.998951477090607,
+      "previous_close": 1.00255861771099,
       "resistance_prior_19": 1.0039708194005699,
       "support_prior_19": 0.9989240329283808,
       "new_event": false,
@@ -383,30 +388,20 @@
     },
     "arbitrum:0x0000000000000000000000000000000000000000": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
-      "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 1555.33,
-      "previous_close": 1552.0399999999997,
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 1522.1899999999998,
+      "previous_close": 1535.9199999999998,
       "resistance_prior_19": 1564.75,
       "support_prior_19": 1523.7699999999998,
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "arbitrum:0xf97f4df75117a78c1a5a0dbb814af92458539fb4": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": "arbitrum:0xf97f4df75117a78c1a5a0dbb814af92458539fb4:1797472800:PROVISIONAL_HOURLY_BREAKOUT",
+      "new_event": true,
+      "last_event_key": "arbitrum:0x0000000000000000000000000000000000000000:1797804000:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "deferred_capacity",
         "articles": []
-      },
-      "last_closed_at": 1797782400
+      }
     },
     "arbitrum:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8": {
       "status": "unavailable",
@@ -426,7 +421,20 @@
       },
       "last_closed_at": 1797768000
     },
-    "arbitrum:0x9623063377ad1b27544c965ccd7342f7ea7e88c7": {
+    "arbitrum:0xf97f4df75117a78c1a5a0dbb814af92458539fb4": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": "arbitrum:0xf97f4df75117a78c1a5a0dbb814af92458539fb4:1797472800:PROVISIONAL_HOURLY_BREAKOUT",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      },
+      "last_closed_at": 1797782400
+    },
+    "arbitrum:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
@@ -435,16 +443,28 @@
       "last_event_key": null,
       "last_news": null
     },
-    "flare:0xad552a648c74d49e10027ab8a618a3ad4901c5be": {
+    "arbitrum:0x9623063377ad1b27544c965ccd7342f7ea7e88c7": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 0.0140620399291815,
+      "previous_close": 0.014287122098251198,
+      "resistance_prior_19": 0.014735125020667999,
+      "support_prior_19": 0.014287122098251198,
+      "new_event": true,
+      "last_event_key": "arbitrum:0x9623063377ad1b27544c965ccd7342f7ea7e88c7:1797804000:PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      }
+    },
+    "flare:0xad552a648c74d49e10027ab8a618a3ad4901c5be": {
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.7878210595650459,
-      "previous_close": 0.783313323764835,
-      "resistance_prior_19": 0.797764807200285,
-      "support_prior_19": 0.774372747901167,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": "flare:0xad552a648c74d49e10027ab8a618a3ad4901c5be:1797735600:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
@@ -455,7 +475,8 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "flare:0xe7cd86e13ac4309349f30b3435a9d337750fc82d": {
       "status": "unavailable",
@@ -472,14 +493,14 @@
     },
     "flare:0x6cd3a5ba46fa254d4d2e3c2b37350ae337e94a0f": {
       "status": "sufficient",
-      "last_closed_at": 1797789600,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 1.00118122986689,
-      "previous_close": 0.994481095546692,
-      "resistance_prior_19": 1.00188769268435,
-      "support_prior_19": 0.9900675698375908,
+      "last_close": 0.995878294848892,
+      "previous_close": 0.993546086068286,
+      "resistance_prior_19": 0.996323274942901,
+      "support_prior_19": 0.9893544698314939,
       "new_event": false,
       "last_event_key": "flare:0x6cd3a5ba46fa254d4d2e3c2b37350ae337e94a0f:1797145200:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
@@ -517,6 +538,32 @@
       },
       "last_closed_at": 1797782400
     },
+    "ethereum:0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null
+    },
+    "ethereum:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": {
+      "status": "sufficient",
+      "last_closed_at": 1797807600,
+      "reason": "closed_candles_available",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 93.97503450544849,
+      "previous_close": 94.3589575641242,
+      "resistance_prior_19": 96.5682279183998,
+      "support_prior_19": 94.3589575641242,
+      "new_event": true,
+      "last_event_key": "ethereum:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9:1797807600:PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      }
+    },
     "ethereum:0xf939e0a03fb07f59a73314e73794be0e57ac1b4e": {
       "status": "unavailable",
       "news_trigger": false,
@@ -527,19 +574,15 @@
       "last_news": null,
       "last_closed_at": 1797688800
     },
-    "ethereum:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+    "ethereum:0x45804880de22913dafe09f4980848ece6ecbaf78": {
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 95.15356677611199,
-      "previous_close": 95.20152948146729,
-      "resistance_prior_19": 96.68598338223569,
-      "support_prior_19": 94.5926519573933,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
-      "last_news": null
+      "last_news": null,
+      "last_closed_at": 1797782400
     },
     "ethereum:0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e": {
       "status": "unavailable",
@@ -559,45 +602,16 @@
       },
       "last_closed_at": 1797606000
     },
-    "ethereum:0xa0df17b5ac76ababa36e1450e2cbcd18a620c845": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797724800
-    },
-    "ethereum:0x45804880de22913dafe09f4980848ece6ecbaf78": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797782400
-    },
-    "ethereum:0x57e114b691db790c35207b2e685d4a43181e6061": {
+    "ethereum:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.127485331946953,
-      "previous_close": 0.126606289106093,
-      "resistance_prior_19": 0.132570689845255,
-      "support_prior_19": 0.125061902376836,
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "ethereum:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
+      "last_close": 5.30308783081237e-08,
+      "previous_close": 5.2867366418054796e-08,
+      "resistance_prior_19": 5.72897822699551e-08,
+      "support_prior_19": 5.2867366418054796e-08,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
@@ -611,11 +625,26 @@
       "last_event_key": null,
       "last_news": null
     },
-    "ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+    "ethereum:0x57e114b691db790c35207b2e685d4a43181e6061": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
       "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null,
+      "last_closed_at": 1797793200
+    },
+    "ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+      "status": "sufficient",
+      "last_closed_at": 1797807600,
+      "reason": "closed_candles_available",
+      "news_trigger": false,
+      "signal": "NO_NEW_BOUNDARY_CROSSING",
+      "last_close": 0.99964694657048,
+      "previous_close": 0.999598915053186,
+      "resistance_prior_19": 1.00114865263842,
+      "support_prior_19": 0.999455594187707,
       "new_event": false,
       "last_event_key": "ethereum:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48:1797202800:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
@@ -626,25 +655,20 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      },
-      "last_closed_at": 1797688800
+      }
     },
     "ethereum:0x0000000000000000000000000000000000000000": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 1555.33,
-      "previous_close": 1551.7599999999998,
-      "resistance_prior_19": 1564.75,
-      "support_prior_19": 1523.7699999999998,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": "ethereum:0x0000000000000000000000000000000000000000:1797249600:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "deferred_capacity",
         "articles": []
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
       "status": "unavailable",
@@ -669,25 +693,16 @@
       "last_news": null,
       "last_closed_at": 1797688800
     },
-    "ethereum:0x04acaf8d2865c0714f79da09645c13fd2888977f": {
+    "ethereum:0xa0df17b5ac76ababa36e1450e2cbcd18a620c845": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.33191333304753595,
-      "previous_close": 0.33172734887889893,
-      "resistance_prior_19": 0.342053574202297,
-      "support_prior_19": 0.330919279732406,
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "ethereum:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
+      "last_close": 0.00197204494846866,
+      "previous_close": 0.0019743193907833896,
+      "resistance_prior_19": 0.00225365067365472,
+      "support_prior_19": 0.00196575288189609,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
@@ -710,34 +725,36 @@
       },
       "last_closed_at": 1797768000
     },
-    "ethereum:0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8": {
+    "ethereum:0x244c8f3638815f31dba7f5a2e34a00ccffed81b8": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
       "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
-      "last_event_key": "ethereum:0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8:1797768000:PROVISIONAL_HOURLY_BREAKOUT",
-      "last_news": {
-        "status": "sampled",
-        "source": "GDELT DOC 2.0",
-        "sample_count_24h": 0,
-        "articles": [],
-        "trend_status": "not_established",
-        "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
-        "checked_at_utc": "2026-12-20T13:14:28.884047+00:00"
-      },
-      "last_closed_at": 1797782400
+      "last_event_key": null,
+      "last_news": null,
+      "last_closed_at": 1797768000
     },
     "ethereum:0x594daad7d77592a2b97b725a7ad59d7e188b5bfa": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null,
+      "last_closed_at": 1797793200
+    },
+    "ethereum:0xc64f76d5048dd12ac0cb54228b5041e77c8d2586": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 8.88651369275407e-06,
-      "previous_close": 8.810063106460748e-06,
-      "resistance_prior_19": 8.97281889630487e-06,
-      "support_prior_19": 8.43590820954397e-06,
+      "last_close": 0.00910502439015825,
+      "previous_close": 0.007384869984623239,
+      "resistance_prior_19": 0.0136725111207324,
+      "support_prior_19": 0.0014289317135224998,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
@@ -751,16 +768,6 @@
       "last_event_key": null,
       "last_news": null
     },
-    "ethereum:0x244c8f3638815f31dba7f5a2e34a00ccffed81b8": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797768000
-    },
     "ethereum:0xa1313eb9f3a445606d9583bcac3ebeb56a858279": {
       "status": "unavailable",
       "news_trigger": false,
@@ -772,17 +779,40 @@
     },
     "ethereum:0x28cb370e56027eeeab4ce81dae411d18fb5b79f2": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797804000,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.00308932815043748,
-      "previous_close": 0.0020361393146938,
+      "last_close": 0.0006778500634998639,
+      "previous_close": 0.0011762405564329898,
       "resistance_prior_19": 0.00435285968856913,
-      "support_prior_19": 0.00039186508781600596,
+      "support_prior_19": 0.00042500515856665796,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
+    },
+    "solana:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null,
+      "last_closed_at": 1797670800
+    },
+    "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
+      "last_event_key": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk:1797746400:PROVISIONAL_HOURLY_BREAKOUT",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      },
+      "last_closed_at": 1797793200
     },
     "solana:FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
       "status": "unavailable",
@@ -803,51 +833,21 @@
       "last_closed_at": 1797782400
     },
     "solana:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797768000
-    },
-    "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
-      "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.13340666383976993,
-      "previous_close": 0.1318940058411862,
-      "resistance_prior_19": 0.13340746733235895,
-      "support_prior_19": 0.11350963763171158,
-      "new_event": false,
-      "last_event_key": "solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk:1797746400:PROVISIONAL_HOURLY_BREAKOUT",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 0.9974564191867628,
+      "previous_close": 0.9981839880319539,
+      "resistance_prior_19": 1.0027720671009177,
+      "support_prior_19": 0.9974581276521476,
+      "new_event": true,
+      "last_event_key": "solana:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH:1797807600:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "deferred_capacity",
         "articles": []
       }
-    },
-    "solana:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797670800
-    },
-    "solana:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797714000
     },
     "solana:So11111111111111111111111111111111111111112": {
       "status": "unavailable",
@@ -867,18 +867,14 @@
       "last_closed_at": 1797782400
     },
     "solana:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.0033029979152418057,
-      "previous_close": 0.003551511869951867,
-      "resistance_prior_19": 0.0037959608223011683,
-      "support_prior_19": 0.003135744118428554,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
-      "last_news": null
+      "last_news": null,
+      "last_closed_at": 1797793200
     },
     "solana:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
       "status": "unavailable",
@@ -898,6 +894,20 @@
       },
       "last_closed_at": 1797724800
     },
+    "solana:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
+      "status": "sufficient",
+      "last_closed_at": 1797807600,
+      "reason": "closed_candles_available",
+      "news_trigger": false,
+      "signal": "NO_NEW_BOUNDARY_CROSSING",
+      "last_close": 0.0013155576549320354,
+      "previous_close": 0.0012251233555514844,
+      "resistance_prior_19": 0.0015868517582510585,
+      "support_prior_19": 0.0012184609646409411,
+      "new_event": false,
+      "last_event_key": null,
+      "last_news": null
+    },
     "solana:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
       "status": "unavailable",
       "news_trigger": false,
@@ -908,27 +918,12 @@
       "last_news": null,
       "last_closed_at": 1797782400
     },
-    "solana:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
+    "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
       "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797768000
-    },
-    "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
-      "news_trigger": true,
-      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
-      "last_close": 0.0006513127198863982,
-      "previous_close": 0.000687043511529753,
-      "resistance_prior_19": 0.0009832712897714956,
-      "support_prior_19": 0.000687043511529753,
-      "new_event": true,
       "last_event_key": "solana:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump:1797793200:PROVISIONAL_HOURLY_BREAKDOWN",
       "last_news": {
         "status": "unavailable",
@@ -938,19 +933,15 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "solana:HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
-      "news_trigger": true,
-      "signal": "PROVISIONAL_HOURLY_BREAKOUT",
-      "last_close": 0.16572812256807112,
-      "previous_close": 0.16514611789145436,
-      "resistance_prior_19": 0.16514611789145436,
-      "support_prior_19": 0.14653046516953233,
-      "new_event": true,
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
       "last_event_key": "solana:HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump:1797793200:PROVISIONAL_HOURLY_BREAKOUT",
       "last_news": {
         "status": "ambiguous_identity",
@@ -959,38 +950,32 @@
         "articles": [],
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage."
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "solana:FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null
-    },
-    "solana:qf6h5QhieVNZAKkNU8tTJcg7ySwrNi1x7Np3fMEpump": {
-      "status": "unavailable",
-      "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
-      "new_event": false,
-      "last_event_key": null,
-      "last_news": null,
-      "last_closed_at": 1797782400
-    },
-    "solana:86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
       "news_trigger": true,
       "signal": "PROVISIONAL_HOURLY_BREAKOUT",
-      "last_close": 1.386483708491265,
-      "previous_close": 1.3768316317060374,
-      "resistance_prior_19": 1.3768316317060374,
-      "support_prior_19": 1.0522062049056342,
+      "last_close": 0.02676895169468913,
+      "previous_close": 0.025994705905887903,
+      "resistance_prior_19": 0.02619719311152121,
+      "support_prior_19": 0.020700318292941278,
       "new_event": true,
+      "last_event_key": "solana:FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump:1797807600:PROVISIONAL_HOURLY_BREAKOUT",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      }
+    },
+    "solana:86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump": {
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
       "last_event_key": "solana:86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump:1797793200:PROVISIONAL_HOURLY_BREAKOUT",
       "last_news": {
         "status": "unavailable",
@@ -1000,19 +985,15 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "solana:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
-      "news_trigger": true,
-      "signal": "PROVISIONAL_HOURLY_BREAKOUT",
-      "last_close": 0.0007367263741123499,
-      "previous_close": 0.0005374947050439114,
-      "resistance_prior_19": 0.0007241372073034681,
-      "support_prior_19": 0.0003299477705419983,
-      "new_event": true,
+      "status": "unavailable",
+      "news_trigger": false,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
+      "new_event": false,
       "last_event_key": "solana:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump:1797793200:PROVISIONAL_HOURLY_BREAKOUT",
       "last_news": {
         "status": "unavailable",
@@ -1022,18 +1003,19 @@
         "trend_status": "not_established",
         "note": "Sampled relevant news is not proof of organic trends or total web coverage.",
         "error": "HTTP Error 429: Too Many Requests"
-      }
+      },
+      "last_closed_at": 1797793200
     },
     "solana:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": {
       "status": "sufficient",
-      "last_closed_at": 1797793200,
+      "last_closed_at": 1797807600,
       "reason": "closed_candles_available",
       "news_trigger": false,
       "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.0008768882280246568,
-      "previous_close": 0.001053948901707537,
+      "last_close": 0.0007275269922643737,
+      "previous_close": 0.0006293626606036139,
       "resistance_prior_19": 0.001981748900653407,
-      "support_prior_19": 0.00023833967030451714,
+      "support_prior_19": 0.0006293626606036139,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
@@ -1061,19 +1043,31 @@
       "last_news": null,
       "last_closed_at": 1797782400
     },
-    "solana:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+    "solana:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump": {
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 0.0009652624526940201,
-      "previous_close": 0.0010675251942438052,
-      "resistance_prior_19": 0.0012059953454235162,
-      "support_prior_19": 0.0005213287539686093,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
       "last_news": null
+    },
+    "solana:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": {
+      "status": "sufficient",
+      "last_closed_at": 1797807600,
+      "reason": "closed_candles_available",
+      "news_trigger": true,
+      "signal": "PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_close": 0.0007246148667380415,
+      "previous_close": 0.0007537945479189132,
+      "resistance_prior_19": 0.0012059953454235162,
+      "support_prior_19": 0.0007537945479189132,
+      "new_event": true,
+      "last_event_key": "solana:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump:1797807600:PROVISIONAL_HOURLY_BREAKDOWN",
+      "last_news": {
+        "status": "deferred_capacity",
+        "articles": []
+      }
     },
     "solana:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": {
       "status": "unavailable",
@@ -1084,34 +1078,35 @@
       "last_event_key": null,
       "last_news": null
     },
-    "solana:C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": {
+    "solana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": {
       "status": "unavailable",
       "news_trigger": false,
       "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
       "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
-      "last_news": null
+      "last_news": null,
+      "last_closed_at": 1797793200
     },
-    "solana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": {
-      "status": "sufficient",
-      "last_closed_at": 1797793200,
-      "reason": "closed_candles_available",
+    "solana:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": {
+      "status": "unavailable",
       "news_trigger": false,
-      "signal": "NO_NEW_BOUNDARY_CROSSING",
-      "last_close": 8.657758306482341e-05,
-      "previous_close": 9.931428386820479e-05,
-      "resistance_prior_19": 0.0002723006470936557,
-      "support_prior_19": 8.57874228200196e-05,
+      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
+      "reason": "HTTP Error 429: Too Many Requests",
       "new_event": false,
       "last_event_key": null,
       "last_news": null
     },
     "solana:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
-      "status": "unavailable",
+      "status": "sufficient",
+      "last_closed_at": 1797807600,
+      "reason": "closed_candles_available",
       "news_trigger": false,
-      "signal": "NO_CONFIRMED_TECHNICAL_EVENT",
-      "reason": "HTTP Error 429: Too Many Requests",
+      "signal": "NO_NEW_BOUNDARY_CROSSING",
+      "last_close": 0.0008215535115957568,
+      "previous_close": 0.0008494685069183846,
+      "resistance_prior_19": 0.0009193518242902396,
+      "support_prior_19": 0.0007895957215621903,
       "new_event": false,
       "last_event_key": null,
       "last_news": null
